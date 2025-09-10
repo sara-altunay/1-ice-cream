@@ -1,0 +1,44 @@
+{
+  "name": "ice-cream-redux-app",
+  "version": "1.0.0",
+  "description": "Ice cream shop app with Redux and Tailwind CSS",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:verbose": "jest --verbose",
+    "start": "node src/index.js",
+    "dev": "npm run build-css & npm run start",
+    "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build-css-once": "tailwindcss -i ./src/input.css -o ./dist/output.css"
+  },
+  "keywords": [
+    "redux",
+    "javascript",
+    "tailwind",
+    "jest",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "redux": "^4.2.1",
+    "redux-thunk": "^2.4.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@testing-library/jest-dom": "^6.1.4",
+    "autoprefixer": "^10.4.16",
+    "babel-jest": "^29.7.0",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jest-transform-stub": "^2.0.0",
+    "postcss": "^8.4.31",
+    "redux-mock-store": "^1.5.5",
+    "tailwindcss": "^3.3.0"
+  }
+}
